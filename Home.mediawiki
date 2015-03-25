@@ -5,7 +5,7 @@ This wiki site describes the system architecture for the next-generation Data Aq
 ADARA stands for "Accelerating Data Acquisition, Reduction, and Analysis" and is a collaborative project between the [http://www.sns.gov/ SNS] and [http://www.ornl.gov/ ORNL's] [http://computing.ornl.gov/ Computing and Computational Sciences Directorate (CCSD)] to develop "next-generation" software and hardware components for [http://www.sns.gov/ SNS] data acquisition.
 The goal of ADARA is to provide real time (streaming) data acquisition and data analysis system(s) for [http://www.sns.gov/ SNS] that will ultimately provide the researchers using the [http://www.sns.gov/ SNS] beam lines with effectively instant access to their reduced experimental data both during, and after, data collection.
 
-[[Image(ADARA.Overview.Figure.thumb.png, link=https://trac.sns.gov/adara/attachment/wiki/WikiStart/ADARA.Overview.Figure.jpg)]]
+![ADARA Overview Figure](https://trac.sns.gov/adara/attachment/wiki/WikiStart/ADARA.Overview.Figure.jpg)
 
 The main ADARA software infrastructure contains the following key software components:
 * [https://trac.sns.gov/adara/wiki#StreamManagementServiceSMS '''Stream Management Service (SMS)'''] for collecting and collating neutron pulse and event data from detector system preprocessors, as well as Process Variables (PVs) from the beamline Slow Controls and Sample Environment subsystems, and producing a hybrid streaming network protocol that combines these data along with run-time experiment/run meta-data;
